@@ -31,6 +31,7 @@ import warnings
 import lightgbm as lgb
 import numpy as np
 import pandas as pd
+import xgboost as xgb
 from catboost import CatBoostClassifier
 from sklearn.compose import ColumnTransformer
 from sklearn.dummy import DummyClassifier
@@ -163,6 +164,7 @@ def run_cv_experiment(
     oof_probs_cal = np.zeros(len(df))
     oof_y = np.zeros(len(df), dtype=int)
     oof_excess = np.zeros(len(df))
+    fold_aucs: list[float] = []
     t0 = time.time()
 
     for tr_i, va_i in skf.split(df, strat_key):
@@ -236,6 +238,31 @@ def run_cv_experiment(
             )
             p_va_cal = iso.predict(p_va)
 
+        elif model_name == 'LightGBM (Reg d=3)':
+            X_tr, X_va, _, _ = fit_transform_fold(X_tr_raw, X_va_raw, cat_cols, num_cols, mode='category')
+            clf = lgb.LGBMClassifier(
+                n_estimators=200, num_leaves=7, max_depth=3, min_child_samples=150,
+                learning_rate=0.04, subsample=0.8, colsample_bytree=0.8,
+                reg_alpha=2.0, reg_lambda=10.0,
+                random_state=RANDOM_STATE, n_jobs=-1, verbose=-1,
+            )
+            clf.fit(X_tr, y_tr, categorical_feature=cat_cols if cat_cols else 'auto')
+            p_va = clf.predict_proba(X_va)[:, 1]
+            p_va_cal = p_va
+
+        elif model_name == 'XGBoost (d=3 Native Cat)':
+            X_tr, X_va, _, _ = fit_transform_fold(X_tr_raw, X_va_raw, cat_cols, num_cols, mode='category')
+            clf = xgb.XGBClassifier(
+                n_estimators=250, max_depth=3, learning_rate=0.04,
+                subsample=0.8, colsample_bytree=0.8,
+                reg_alpha=1.0, reg_lambda=5.0,
+                enable_categorical=True, tree_method='hist',
+                random_state=RANDOM_STATE, eval_metric='logloss', n_jobs=-1,
+            )
+            clf.fit(X_tr, y_tr)
+            p_va = clf.predict_proba(X_va)[:, 1]
+            p_va_cal = p_va
+
         elif model_name == 'CatBoost (Native Cat)':
             X_tr, X_va, _, _ = fit_transform_fold(X_tr_raw, X_va_raw, cat_cols, num_cols, mode='str')
             clf = CatBoostClassifier(
@@ -251,9 +278,13 @@ def run_cv_experiment(
 
         oof_probs[va_i] = p_va
         oof_probs_cal[va_i] = p_va_cal
+        fold_aucs.append(float(roc_auc_score(y_va, p_va)))
 
     elapsed = time.time() - t0
     m = _business_metrics(oof_y, oof_probs, oof_excess)
+    m['fold_aucs'] = [round(x, 4) for x in fold_aucs]
+    m['roc_auc_fold_mean'] = round(float(np.mean(fold_aucs)), 4)
+    m['roc_auc_fold_std'] = round(float(np.std(fold_aucs)), 4)
     m['brier_isotonic_inner'] = float(brier_score_loss(oof_y, oof_probs_cal))
     m['positive_rate'] = float(oof_y.mean())
     m['n_features'] = len(cols)
@@ -324,6 +355,8 @@ def run_v3(base_dir: str) -> dict:
         ('SetA_StrictContext__LightGBM', SET_A_STRICT_CONTEXT, 'LightGBM (Native Cat)'),
         ('SetB_WithPolicy__LogReg', SET_B_WITH_POLICY, 'Logistic Regression (OHE)'),
         ('SetB_WithPolicy__LightGBM', SET_B_WITH_POLICY, 'LightGBM (Native Cat)'),
+        ('SetB_WithPolicy__LightGBM_Reg', SET_B_WITH_POLICY, 'LightGBM (Reg d=3)'),
+        ('SetB_WithPolicy__XGBoost', SET_B_WITH_POLICY, 'XGBoost (d=3 Native Cat)'),
         ('SetB_WithPolicy__CatBoost', SET_B_WITH_POLICY, 'CatBoost (Native Cat)'),
         ('SetC_WithProcess__LightGBM', SET_C_WITH_PROCESS, 'LightGBM (Native Cat)'),
     ]
@@ -350,6 +383,13 @@ def run_v3(base_dir: str) -> dict:
         'SetB_by_BusinessUnit_top6': _slice_audit(meta, y_b, p_b, 'BusinessUnit', top_n=6),
     }
 
+    # Paired fold-win check: LogReg vs every Set B tree model
+    lr_folds = results['SetB_WithPolicy__LogReg']['fold_aucs']
+    paired_fold_wins = {
+        k: f"{sum(a > b for a, b in zip(lr_folds, results[k]['fold_aucs']))}/5"
+        for k in ('SetB_WithPolicy__LightGBM', 'SetB_WithPolicy__LightGBM_Reg', 'SetB_WithPolicy__XGBoost', 'SetB_WithPolicy__CatBoost')
+    }
+
     report = {
         'model_version': 'v3_excess_flight_emissions',
         'target_definition': f'Flight TransportCO2e > {EXCESS_MULTIPLIER}x route Economy Flight median (train-fold only)',
@@ -365,6 +405,7 @@ def run_v3(base_dir: str) -> dict:
             'SetB_WithPolicy': SET_B_WITH_POLICY,
             'SetC_WithProcess': SET_C_WITH_PROCESS,
         },
+        'paired_fold_wins_logreg': paired_fold_wins,
         'results': results,
         'slices': slices,
         'known_limitations': [
