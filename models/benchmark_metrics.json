@@ -1,0 +1,472 @@
+{
+  "framework": "TRIM v2 (Zero-Leakage Pre-Booking + Process-Mining Audit)",
+  "n_features_production": 17,
+  "features_production": [
+    "ShippingTypeDescription",
+    "IsPremiumFlight",
+    "IsTrain",
+    "IsIntercontinental",
+    "Route",
+    "DepContinent",
+    "HotelNights",
+    "OutOfPolicyFlag",
+    "Purpose",
+    "BusinessUnit",
+    "BookingToSubmitHours",
+    "DaysPreapproved",
+    "SubmitMonth",
+    "SubmitDayOfWeek",
+    "SubmitHour",
+    "IsWeekendSubmit",
+    "LogNetCosts"
+  ],
+  "leakage_fixes": [
+    "Removed concat([train, test]) LabelEncoder fit \u2014 SafeOrdinalEncoder fits on train only.",
+    "Moved BookingToSubmitHours / SubmitToApprovalHours median imputation strictly inside CV folds.",
+    "Excluded mode-revealing events (Take Flight/Train, Pickup Rental, etc.) from NonModeStepCount.",
+    "Separated pre-booking screener features from post-submission/post-trip audit features."
+  ],
+  "final_model": "XGBoost (60%) + LightGBM (40%) pre-booking ensemble (train-only encoders)",
+  "high_auc_explanation": "HighCarbon is the top 25th percentile of TotalCO2e, which depends heavily on route distance and cabin class (T+R features). Without ANY route/cabin features, the old 7-feature I+M baseline achieved 0.6698 ROC-AUC; adding process-mining, seasonality, native categoricals, and tuning reached 0.6726 ROC-AUC (measured, 5-fold CV).",
+  "benchmark_summary": {
+    "Logistic Regression (OHE)": {
+      "roc_auc": 0.9990129138431524,
+      "pr_auc": 0.9972531044882499,
+      "f1": 0.9747763419483101,
+      "precision": 0.9889070969368461,
+      "recall": 0.9610437339213524,
+      "accuracy": 0.9875629891712233,
+      "log_loss": 0.03548905107653337,
+      "brier_score": 0.00983914304888011,
+      "train_time_s": 7.08293342590332
+    },
+    "LightGBM (Native Cat)": {
+      "roc_auc": 0.9993333612202964,
+      "pr_auc": 0.9981267980134877,
+      "f1": 0.9865142997573189,
+      "precision": 0.9895236334504222,
+      "recall": 0.9835232145044714,
+      "accuracy": 0.9932760495642451,
+      "log_loss": 0.024031412683614917,
+      "brier_score": 0.006309115762193991,
+      "train_time_s": 16.210524082183838
+    },
+    "XGBoost (Native Cat)": {
+      "roc_auc": 0.9993144406939156,
+      "pr_auc": 0.9979658073376247,
+      "f1": 0.9866396388095457,
+      "precision": 0.9894659027906118,
+      "recall": 0.9838294744579199,
+      "accuracy": 0.9933373156274411,
+      "log_loss": 0.023309571313106275,
+      "brier_score": 0.006189833447505793,
+      "train_time_s": 20.49882173538208
+    },
+    "CatBoost (Native Cat)": {
+      "roc_auc": 0.9993359907912873,
+      "pr_auc": 0.9981227683367279,
+      "f1": 0.9865142997573189,
+      "precision": 0.9895236334504222,
+      "recall": 0.9835232145044714,
+      "accuracy": 0.9932760495642451,
+      "log_loss": 0.02356314512502816,
+      "brier_score": 0.006105146639783535,
+      "train_time_s": 21.31906795501709
+    },
+    "Ensemble Blend (LGB+XGB+CAT)": {
+      "roc_auc": 0.9993267072297632,
+      "pr_auc": 0.9980709545287171,
+      "f1": 0.9865462587541467,
+      "precision": 0.989463955637708,
+      "recall": 0.9836457184858508,
+      "accuracy": 0.9932913660800441,
+      "log_loss": 0.02325388282639218,
+      "brier_score": 0.006153639285666098,
+      "train_time_s": 58.02841377258301
+    }
+  },
+  "ablation_study": {
+    "Old I+M Baseline (7 feats, no process/seasonality)": {
+      "roc_auc": 0.6697787032616681,
+      "pr_auc": 0.39426106277587813,
+      "f1": 0.20702951208660833,
+      "precision": 0.536510376633359,
+      "recall": 0.12826166850422638,
+      "accuracy": 0.7543077700684648,
+      "log_loss": 0.5217034227088023,
+      "brier_score": 0.17300177994648192,
+      "train_time_s": 5.054405212402344,
+      "n_features": 7,
+      "features": [
+        "HotelNights",
+        "LogNetCosts",
+        "OutOfPolicyFlag",
+        "Purpose",
+        "BusinessUnit",
+        "BookingToSubmitHours",
+        "DaysPreapproved"
+      ]
+    },
+    "Pre-Booking Behav + Seasonality (no T+R, no cost)": {
+      "roc_auc": 0.6686419536082179,
+      "pr_auc": 0.393947873374652,
+      "f1": 0.2046783625730994,
+      "precision": 0.5360851505711319,
+      "recall": 0.12648536077422518,
+      "accuracy": 0.7542005544578719,
+      "log_loss": 0.5220031242515392,
+      "brier_score": 0.17313414209568137,
+      "train_time_s": 5.763009071350098,
+      "n_features": 10,
+      "features": [
+        "HotelNights",
+        "OutOfPolicyFlag",
+        "Purpose",
+        "BusinessUnit",
+        "BookingToSubmitHours",
+        "DaysPreapproved",
+        "SubmitMonth",
+        "SubmitDayOfWeek",
+        "SubmitHour",
+        "IsWeekendSubmit"
+      ]
+    },
+    "Behav + Process-Mining Audit (no T+R, no cost)": {
+      "roc_auc": 0.6709709866522401,
+      "pr_auc": 0.3957323103507715,
+      "f1": 0.1993130568968092,
+      "precision": 0.5320223226149349,
+      "recall": 0.12262648536077422,
+      "accuracy": 0.7536338433733094,
+      "log_loss": 0.522011607516522,
+      "brier_score": 0.17304918663429414,
+      "train_time_s": 6.626152753829956,
+      "n_features": 22,
+      "features": [
+        "HotelNights",
+        "OutOfPolicyFlag",
+        "Purpose",
+        "BusinessUnit",
+        "BookingToSubmitHours",
+        "DaysPreapproved",
+        "SubmitMonth",
+        "SubmitDayOfWeek",
+        "SubmitHour",
+        "IsWeekendSubmit",
+        "SubmitToApprovalHours",
+        "NonModeStepCount",
+        "OutOfOrderFlag",
+        "NumReworkOrEdits",
+        "HasReworkOrEdit",
+        "ExpenseDeniedFlag",
+        "ExpenseDenialReason",
+        "ExpenseReimbReason",
+        "ProcessCode",
+        "IsStandardVariant",
+        "ExtensionLength",
+        "HasTripExtension"
+      ]
+    },
+    "Behav + Process-Mining + LogNetCosts (no T+R)": {
+      "roc_auc": 0.6715772028444732,
+      "pr_auc": 0.39571581104711195,
+      "f1": 0.19638578274760382,
+      "precision": 0.5307609282245008,
+      "recall": 0.12048266568663482,
+      "accuracy": 0.7534347286679226,
+      "log_loss": 0.5219439194609315,
+      "brier_score": 0.17303659454556855,
+      "train_time_s": 6.50623083114624,
+      "n_features": 23,
+      "features": [
+        "HotelNights",
+        "OutOfPolicyFlag",
+        "Purpose",
+        "BusinessUnit",
+        "BookingToSubmitHours",
+        "DaysPreapproved",
+        "SubmitMonth",
+        "SubmitDayOfWeek",
+        "SubmitHour",
+        "IsWeekendSubmit",
+        "SubmitToApprovalHours",
+        "NonModeStepCount",
+        "OutOfOrderFlag",
+        "NumReworkOrEdits",
+        "HasReworkOrEdit",
+        "ExpenseDeniedFlag",
+        "ExpenseDenialReason",
+        "ExpenseReimbReason",
+        "ProcessCode",
+        "IsStandardVariant",
+        "ExtensionLength",
+        "HasTripExtension",
+        "LogNetCosts"
+      ]
+    },
+    "Behav + Process-Mining \u2014 CatBoost Native (no T+R)": {
+      "roc_auc": 0.6726497337957185,
+      "pr_auc": 0.39670264169956143,
+      "f1": 0.21008692235918086,
+      "precision": 0.5298488976963092,
+      "recall": 0.13101800808526276,
+      "accuracy": 0.7536338433733094,
+      "log_loss": 0.5206790856212008,
+      "brier_score": 0.17265748977559361,
+      "train_time_s": 27.195366144180298,
+      "n_features": 23,
+      "features": [
+        "HotelNights",
+        "OutOfPolicyFlag",
+        "Purpose",
+        "BusinessUnit",
+        "BookingToSubmitHours",
+        "DaysPreapproved",
+        "SubmitMonth",
+        "SubmitDayOfWeek",
+        "SubmitHour",
+        "IsWeekendSubmit",
+        "SubmitToApprovalHours",
+        "NonModeStepCount",
+        "OutOfOrderFlag",
+        "NumReworkOrEdits",
+        "HasReworkOrEdit",
+        "ExpenseDeniedFlag",
+        "ExpenseDenialReason",
+        "ExpenseReimbReason",
+        "ProcessCode",
+        "IsStandardVariant",
+        "ExtensionLength",
+        "HasTripExtension",
+        "LogNetCosts"
+      ]
+    },
+    "T+R only \u2014 Transport & Route (6 feats)": {
+      "roc_auc": 0.9969782138592257,
+      "pr_auc": 0.990524157840149,
+      "f1": 0.9540708474793415,
+      "precision": 0.9998657357679914,
+      "recall": 0.9122871493323533,
+      "accuracy": 0.978036116344254,
+      "log_loss": 0.04631515779737361,
+      "brier_score": 0.01544490944011814,
+      "train_time_s": 2.366318941116333,
+      "n_features": 6,
+      "features": [
+        "ShippingTypeDescription",
+        "IsPremiumFlight",
+        "IsTrain",
+        "IsIntercontinental",
+        "Route",
+        "DepContinent"
+      ]
+    },
+    "Full Pre-Booking Model (T+R + Behav + Cost)": {
+      "roc_auc": 0.9993145288883756,
+      "pr_auc": 0.9980301697034495,
+      "f1": 0.9866076913625752,
+      "precision": 0.9895255699322243,
+      "recall": 0.9837069704765404,
+      "accuracy": 0.9933219991116421,
+      "log_loss": 0.023028321862276945,
+      "brier_score": 0.006068009971687746,
+      "train_time_s": 4.554380655288696,
+      "n_features": 17,
+      "features": [
+        "ShippingTypeDescription",
+        "IsPremiumFlight",
+        "IsTrain",
+        "IsIntercontinental",
+        "Route",
+        "DepContinent",
+        "HotelNights",
+        "OutOfPolicyFlag",
+        "Purpose",
+        "BusinessUnit",
+        "BookingToSubmitHours",
+        "DaysPreapproved",
+        "SubmitMonth",
+        "SubmitDayOfWeek",
+        "SubmitHour",
+        "IsWeekendSubmit",
+        "LogNetCosts"
+      ]
+    },
+    "Behav + Process-Mining \u2014 LightGBM Tuned (no T+R)": {
+      "roc_auc": 0.6722351529061379,
+      "pr_auc": 0.3970016119029934,
+      "f1": 0.19835123657257056,
+      "precision": 0.5380862022228247,
+      "recall": 0.12158520151904936,
+      "accuracy": 0.7542465040052689,
+      "log_loss": 0.5208069881113897,
+      "brier_score": 0.17269836989367915,
+      "train_time_s": 4.791707754135132,
+      "n_features": 23,
+      "features": [
+        "HotelNights",
+        "OutOfPolicyFlag",
+        "Purpose",
+        "BusinessUnit",
+        "BookingToSubmitHours",
+        "DaysPreapproved",
+        "SubmitMonth",
+        "SubmitDayOfWeek",
+        "SubmitHour",
+        "IsWeekendSubmit",
+        "SubmitToApprovalHours",
+        "NonModeStepCount",
+        "OutOfOrderFlag",
+        "NumReworkOrEdits",
+        "HasReworkOrEdit",
+        "ExpenseDeniedFlag",
+        "ExpenseDenialReason",
+        "ExpenseReimbReason",
+        "ProcessCode",
+        "IsStandardVariant",
+        "ExtensionLength",
+        "HasTripExtension",
+        "LogNetCosts"
+      ]
+    }
+  },
+  "tuning_summary": {
+    "best_params": {
+      "n_estimators": 300,
+      "num_leaves": 15,
+      "min_child_samples": 80,
+      "learning_rate": 0.04,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 2.0
+    },
+    "best_5fold_metrics": {
+      "roc_auc": 0.6722351529061379,
+      "pr_auc": 0.3970016119029934,
+      "f1": 0.19835123657257056,
+      "brier_score": 0.17269836989367915,
+      "log_loss": 0.5208069881113897
+    },
+    "trials_3fold": [
+      {
+        "trial": 1,
+        "params": {
+          "n_estimators": 300,
+          "num_leaves": 15,
+          "min_child_samples": 80,
+          "learning_rate": 0.04,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 2.0
+        },
+        "roc_auc": 0.6691271182129445,
+        "pr_auc": 0.39399283066815305,
+        "brier_score": 0.17311973316405518
+      },
+      {
+        "trial": 2,
+        "params": {
+          "n_estimators": 400,
+          "num_leaves": 31,
+          "min_child_samples": 50,
+          "learning_rate": 0.03,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 2.0
+        },
+        "roc_auc": 0.6688433034368124,
+        "pr_auc": 0.3931174932477694,
+        "brier_score": 0.1734829290005252
+      },
+      {
+        "trial": 3,
+        "params": {
+          "n_estimators": 350,
+          "num_leaves": 63,
+          "min_child_samples": 100,
+          "learning_rate": 0.03,
+          "subsample": 0.85,
+          "colsample_bytree": 0.75,
+          "reg_alpha": 1.0,
+          "reg_lambda": 5.0
+        },
+        "roc_auc": 0.6673484311090018,
+        "pr_auc": 0.3898334197369081,
+        "brier_score": 0.17408920981043552
+      }
+    ]
+  },
+  "feature_importance": [
+    {
+      "Feature": "IsIntercontinental",
+      "Importance": 0.49340105056762695
+    },
+    {
+      "Feature": "IsPremiumFlight",
+      "Importance": 0.2218906283378601
+    },
+    {
+      "Feature": "Route",
+      "Importance": 0.09956178814172745
+    },
+    {
+      "Feature": "DepContinent",
+      "Importance": 0.0622233971953392
+    },
+    {
+      "Feature": "ShippingTypeDescription",
+      "Importance": 0.052291564643383026
+    },
+    {
+      "Feature": "HotelNights",
+      "Importance": 0.030805576592683792
+    },
+    {
+      "Feature": "IsTrain",
+      "Importance": 0.015355629846453667
+    },
+    {
+      "Feature": "BookingToSubmitHours",
+      "Importance": 0.009244648739695549
+    },
+    {
+      "Feature": "OutOfPolicyFlag",
+      "Importance": 0.003909550607204437
+    },
+    {
+      "Feature": "IsWeekendSubmit",
+      "Importance": 0.0018679044442251325
+    },
+    {
+      "Feature": "Purpose",
+      "Importance": 0.0014745865482836962
+    },
+    {
+      "Feature": "SubmitDayOfWeek",
+      "Importance": 0.0014332516584545374
+    },
+    {
+      "Feature": "DaysPreapproved",
+      "Importance": 0.0013423594646155834
+    },
+    {
+      "Feature": "BusinessUnit",
+      "Importance": 0.0013313479721546173
+    },
+    {
+      "Feature": "SubmitMonth",
+      "Importance": 0.0013241649139672518
+    },
+    {
+      "Feature": "LogNetCosts",
+      "Importance": 0.0012805749429389834
+    },
+    {
+      "Feature": "SubmitHour",
+      "Importance": 0.0012619864428415895
+    }
+  ]
+}

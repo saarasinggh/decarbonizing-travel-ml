@@ -1,0 +1,1602 @@
+[
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Istanbul",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":5638.8622865116,
+    "AvgCost":2201.1627906977,
+    "TripCount":86
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Istanbul",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":5657.0353309091,
+    "AvgCost":1786.3636363636,
+    "TripCount":11
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Istanbul",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":3607.28576,
+    "AvgCost":2490.0,
+    "TripCount":20
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Istanbul",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":4336.1602098361,
+    "AvgCost":2459.0163934426,
+    "TripCount":61
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Istanbul",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":4328.3748,
+    "AvgCost":1965.0,
+    "TripCount":60
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":5789.3237915152,
+    "AvgCost":2138.6363636364,
+    "TripCount":66
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":5783.1753066667,
+    "AvgCost":2087.5,
+    "TripCount":12
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":6735.6500723478,
+    "AvgCost":2079.347826087,
+    "TripCount":138
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":2351.0993156203,
+    "AvgCost":2108.5443037975,
+    "TripCount":316
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":3696.9300266667,
+    "AvgCost":2450.0,
+    "TripCount":6
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":9288.9343105455,
+    "AvgCost":2168.1818181818,
+    "TripCount":11
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":933.0911660606,
+    "AvgCost":2156.8181818182,
+    "TripCount":66
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":4450.0724551724,
+    "AvgCost":2425.8620689655,
+    "TripCount":58
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":4444.9953,
+    "AvgCost":2231.25,
+    "TripCount":40
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Moscow",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":4162.304955053,
+    "AvgCost":2093.109540636,
+    "TripCount":283
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Moscow",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":4172.0273081481,
+    "AvgCost":2022.2222222222,
+    "TripCount":54
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Moscow",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":4829.6464876848,
+    "AvgCost":2143.7238493724,
+    "TripCount":717
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Moscow",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":1712.4224964139,
+    "AvgCost":2099.3762993763,
+    "TripCount":1443
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Moscow",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":2675.4621733333,
+    "AvgCost":2386.6666666667,
+    "TripCount":45
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Moscow",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":6628.1536884348,
+    "AvgCost":2011.9565217391,
+    "TripCount":46
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Moscow",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":563.0311835444,
+    "AvgCost":2086.4583333333,
+    "TripCount":288
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Moscow",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":3214.6625700787,
+    "AvgCost":2231.6929133858,
+    "TripCount":254
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Moscow",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":3212.3480780488,
+    "AvgCost":2316.5853658537,
+    "TripCount":205
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New Delhi",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":3448.2318031902,
+    "AvgCost":2161.1963190184,
+    "TripCount":326
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New Delhi",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":3442.0133182609,
+    "AvgCost":2315.2173913043,
+    "TripCount":46
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New Delhi",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":3287.1108058367,
+    "AvgCost":2122.7678571429,
+    "TripCount":784
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New Delhi",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":1234.7555742171,
+    "AvgCost":2127.781479014,
+    "TripCount":1501
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New Delhi",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":2259.7759897872,
+    "AvgCost":1997.8723404255,
+    "TripCount":47
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New Delhi",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":4475.8794566667,
+    "AvgCost":2002.5,
+    "TripCount":60
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New Delhi",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":715.8895406964,
+    "AvgCost":2167.6470588235,
+    "TripCount":357
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New Delhi",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":2678.9812755245,
+    "AvgCost":2254.7202797203,
+    "TripCount":286
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New Delhi",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":2662.1163665198,
+    "AvgCost":2076.2114537445,
+    "TripCount":227
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New York",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":9062.8384125455,
+    "AvgCost":2090.7272727273,
+    "TripCount":275
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New York",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":12473.2168533333,
+    "AvgCost":1712.5,
+    "TripCount":12
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"New York",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":2206.8619156471,
+    "AvgCost":2290.5882352941,
+    "TripCount":85
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Sydney",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":6719.987698,
+    "AvgCost":2137.5,
+    "TripCount":80
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Sydney",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":6708.8493646667,
+    "AvgCost":1916.6666666667,
+    "TripCount":9
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Sydney",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":7442.8335605738,
+    "AvgCost":2133.606557377,
+    "TripCount":183
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Sydney",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":2636.0046782669,
+    "AvgCost":2179.6348314607,
+    "TripCount":356
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Sydney",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":4288.4507093846,
+    "AvgCost":2434.6153846154,
+    "TripCount":13
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Sydney",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":10273.75519,
+    "AvgCost":1940.625,
+    "TripCount":16
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Sydney",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":1103.0723411538,
+    "AvgCost":2194.6153846154,
+    "TripCount":65
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Sydney",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":5156.3404041538,
+    "AvgCost":2208.4615384615,
+    "TripCount":65
+  },
+  {
+    "DepartureLocationCity":"Beijing",
+    "ArrivalLocationCity":"Sydney",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":5180.7496952549,
+    "AvgCost":1738.2352941176,
+    "TripCount":51
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Amsterdam",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":422.9614816311,
+    "AvgCost":2166.388308977,
+    "TripCount":479
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Amsterdam",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":426.9557352608,
+    "AvgCost":2084.8101265823,
+    "TripCount":79
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Amsterdam",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":304.2394279143,
+    "AvgCost":2160.0,
+    "TripCount":35
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Amsterdam",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":283.610921233,
+    "AvgCost":2403.2967032967,
+    "TripCount":91
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Amsterdam",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":344.1451422,
+    "AvgCost":1550.0,
+    "TripCount":3
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Amsterdam",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":86.283386064,
+    "AvgCost":2325.0,
+    "TripCount":10
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Amsterdam",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":337.7488454901,
+    "AvgCost":2195.8015267176,
+    "TripCount":393
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Amsterdam",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":337.07590391,
+    "AvgCost":2132.8125,
+    "TripCount":320
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":466.0431993583,
+    "AvgCost":2185.8565737052,
+    "TripCount":753
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":462.6885687579,
+    "AvgCost":2213.1578947368,
+    "TripCount":57
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"London",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":156.500826247,
+    "AvgCost":2111.6071428571,
+    "TripCount":336
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Madrid",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":1370.8939788007,
+    "AvgCost":2164.8648648649,
+    "TripCount":592
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Madrid",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":1374.0521793884,
+    "AvgCost":2230.1652892562,
+    "TripCount":121
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Madrid",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":852.7973238612,
+    "AvgCost":2196.3110667996,
+    "TripCount":1003
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Madrid",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":881.471254667,
+    "AvgCost":2154.0,
+    "TripCount":100
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Madrid",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":862.4068381771,
+    "AvgCost":2286.4285714286,
+    "TripCount":70
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Madrid",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":135.7435686226,
+    "AvgCost":2134.6428571429,
+    "TripCount":420
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Madrid",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":1060.8319148203,
+    "AvgCost":2212.8964059197,
+    "TripCount":473
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Madrid",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":1062.0331655657,
+    "AvgCost":2068.1818181818,
+    "TripCount":396
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":631.6346564209,
+    "AvgCost":2192.5531914894,
+    "TripCount":235
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":629.884206716,
+    "AvgCost":2442.0,
+    "TripCount":25
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":426.4702500493,
+    "AvgCost":2089.9103139013,
+    "TripCount":446
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":409.0815354684,
+    "AvgCost":2247.3684210526,
+    "TripCount":57
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":420.2297548261,
+    "AvgCost":2145.652173913,
+    "TripCount":23
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":77.3898684797,
+    "AvgCost":2067.7966101695,
+    "TripCount":177
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":493.7560048462,
+    "AvgCost":2180.7692307692,
+    "TripCount":208
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":493.9436636678,
+    "AvgCost":2227.1929824561,
+    "TripCount":171
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Rome",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":900.6359950018,
+    "AvgCost":2115.7894736842,
+    "TripCount":171
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Rome",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":900.6123229462,
+    "AvgCost":2117.3076923077,
+    "TripCount":26
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Rome",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":575.3536031926,
+    "AvgCost":2230.073800738,
+    "TripCount":271
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Rome",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":592.4434572516,
+    "AvgCost":2075.8064516129,
+    "TripCount":31
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Rome",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":565.7143412,
+    "AvgCost":2172.0,
+    "TripCount":25
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Rome",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":132.1511338807,
+    "AvgCost":2027.5,
+    "TripCount":120
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Rome",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":699.4269632467,
+    "AvgCost":2214.9635036496,
+    "TripCount":137
+  },
+  {
+    "DepartureLocationCity":"Berlin",
+    "ArrivalLocationCity":"Rome",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":701.8981474607,
+    "AvgCost":2113.3333333333,
+    "TripCount":135
+  },
+  {
+    "DepartureLocationCity":"Cape Town",
+    "ArrivalLocationCity":"Johannesburg",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":924.2354285733,
+    "AvgCost":2151.7453798768,
+    "TripCount":487
+  },
+  {
+    "DepartureLocationCity":"Cape Town",
+    "ArrivalLocationCity":"Johannesburg",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":940.925823771,
+    "AvgCost":2101.6129032258,
+    "TripCount":93
+  },
+  {
+    "DepartureLocationCity":"Cape Town",
+    "ArrivalLocationCity":"Johannesburg",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":643.0638980471,
+    "AvgCost":2168.9655172414,
+    "TripCount":87
+  },
+  {
+    "DepartureLocationCity":"Cape Town",
+    "ArrivalLocationCity":"Johannesburg",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":741.1076473035,
+    "AvgCost":2158.2089552239,
+    "TripCount":402
+  },
+  {
+    "DepartureLocationCity":"Cape Town",
+    "ArrivalLocationCity":"Johannesburg",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":745.753914924,
+    "AvgCost":2189.9122807018,
+    "TripCount":342
+  },
+  {
+    "DepartureLocationCity":"Fukuoka",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":721.9484810421,
+    "AvgCost":1996.261682243,
+    "TripCount":107
+  },
+  {
+    "DepartureLocationCity":"Fukuoka",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":727.289377681,
+    "AvgCost":2407.1428571429,
+    "TripCount":21
+  },
+  {
+    "DepartureLocationCity":"Fukuoka",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":498.3085783714,
+    "AvgCost":1457.1428571429,
+    "TripCount":14
+  },
+  {
+    "DepartureLocationCity":"Fukuoka",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":581.7619935536,
+    "AvgCost":2267.3913043478,
+    "TripCount":69
+  },
+  {
+    "DepartureLocationCity":"Fukuoka",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":568.2501334452,
+    "AvgCost":2172.5806451613,
+    "TripCount":62
+  },
+  {
+    "DepartureLocationCity":"Hamburg",
+    "ArrivalLocationCity":"Berlin",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":211.8515446043,
+    "AvgCost":2341.3043478261,
+    "TripCount":115
+  },
+  {
+    "DepartureLocationCity":"Hamburg",
+    "ArrivalLocationCity":"Berlin",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":206.0352059316,
+    "AvgCost":2384.2105263158,
+    "TripCount":19
+  },
+  {
+    "DepartureLocationCity":"Hamburg",
+    "ArrivalLocationCity":"Berlin",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":147.3099367,
+    "AvgCost":1938.0,
+    "TripCount":25
+  },
+  {
+    "DepartureLocationCity":"Hamburg",
+    "ArrivalLocationCity":"Berlin",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":174.7183550805,
+    "AvgCost":2274.1379310345,
+    "TripCount":87
+  },
+  {
+    "DepartureLocationCity":"Hamburg",
+    "ArrivalLocationCity":"Berlin",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":166.8049667042,
+    "AvgCost":2275.3521126761,
+    "TripCount":71
+  },
+  {
+    "DepartureLocationCity":"Hamburg",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":546.9901530159,
+    "AvgCost":2088.0681818182,
+    "TripCount":176
+  },
+  {
+    "DepartureLocationCity":"Hamburg",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":538.5324922655,
+    "AvgCost":2063.7931034483,
+    "TripCount":29
+  },
+  {
+    "DepartureLocationCity":"Hamburg",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":360.2786164759,
+    "AvgCost":2229.3103448276,
+    "TripCount":29
+  },
+  {
+    "DepartureLocationCity":"Hamburg",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":419.2550572504,
+    "AvgCost":2200.8403361345,
+    "TripCount":119
+  },
+  {
+    "DepartureLocationCity":"Hamburg",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":424.435790056,
+    "AvgCost":2104.5,
+    "TripCount":100
+  },
+  {
+    "DepartureLocationCity":"Madrid",
+    "ArrivalLocationCity":"Lisbon",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":414.3832422198,
+    "AvgCost":2186.320754717,
+    "TripCount":106
+  },
+  {
+    "DepartureLocationCity":"Madrid",
+    "ArrivalLocationCity":"Lisbon",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":436.2014651417,
+    "AvgCost":2487.5,
+    "TripCount":12
+  },
+  {
+    "DepartureLocationCity":"Madrid",
+    "ArrivalLocationCity":"Lisbon",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":284.42519239,
+    "AvgCost":2122.5,
+    "TripCount":20
+  },
+  {
+    "DepartureLocationCity":"Madrid",
+    "ArrivalLocationCity":"Lisbon",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":336.263460186,
+    "AvgCost":2236.0465116279,
+    "TripCount":86
+  },
+  {
+    "DepartureLocationCity":"Madrid",
+    "ArrivalLocationCity":"Lisbon",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":345.12073165,
+    "AvgCost":2198.4375,
+    "TripCount":64
+  },
+  {
+    "DepartureLocationCity":"Mexico City",
+    "ArrivalLocationCity":"Miami",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":1998.2503265043,
+    "AvgCost":2181.8181818182,
+    "TripCount":704
+  },
+  {
+    "DepartureLocationCity":"Mexico City",
+    "ArrivalLocationCity":"Miami",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":2003.3047844463,
+    "AvgCost":2206.6115702479,
+    "TripCount":121
+  },
+  {
+    "DepartureLocationCity":"Mexico City",
+    "ArrivalLocationCity":"Miami",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":1292.9854262931,
+    "AvgCost":2050.8620689655,
+    "TripCount":116
+  },
+  {
+    "DepartureLocationCity":"Mexico City",
+    "ArrivalLocationCity":"Miami",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":1547.4563995144,
+    "AvgCost":2136.5482233503,
+    "TripCount":591
+  },
+  {
+    "DepartureLocationCity":"Mexico City",
+    "ArrivalLocationCity":"Miami",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":1549.5104313988,
+    "AvgCost":2149.2768595041,
+    "TripCount":484
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Berlin",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":5312.5860761379,
+    "AvgCost":2068.1034482759,
+    "TripCount":174
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Berlin",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":7303.929714,
+    "AvgCost":2212.5,
+    "TripCount":16
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Berlin",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":48.0767123288,
+    "AvgCost":2013.698630137,
+    "TripCount":73
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Mexico City",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":2411.6505708348,
+    "AvgCost":2159.5493562232,
+    "TripCount":466
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Mexico City",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":2413.7254247067,
+    "AvgCost":2026.0,
+    "TripCount":75
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Mexico City",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":1547.3315094864,
+    "AvgCost":2179.7345767575,
+    "TripCount":1394
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Mexico City",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":1559.2518902727,
+    "AvgCost":2203.2467532468,
+    "TripCount":77
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Mexico City",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":1546.1459128675,
+    "AvgCost":2089.156626506,
+    "TripCount":83
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Mexico City",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":681.2132664432,
+    "AvgCost":2149.0566037736,
+    "TripCount":477
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Mexico City",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":1868.0687758997,
+    "AvgCost":2066.2601626016,
+    "TripCount":369
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Mexico City",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":1862.7025306828,
+    "AvgCost":2123.7931034483,
+    "TripCount":290
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":4842.0330784118,
+    "AvgCost":2145.7720588235,
+    "TripCount":544
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":6662.5740653333,
+    "AvgCost":2055.0,
+    "TripCount":30
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Paris",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":36.9918478261,
+    "AvgCost":2297.2826086957,
+    "TripCount":184
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":103.1628571429,
+    "AvgCost":1795.7142857143,
+    "TripCount":35
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":95.2625,
+    "AvgCost":1387.5,
+    "TripCount":8
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":9025.5828602617,
+    "AvgCost":2049.5327102804,
+    "TripCount":107
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":77.0428571429,
+    "AvgCost":1971.4285714286,
+    "TripCount":7
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":12337.66899,
+    "AvgCost":3150.0,
+    "TripCount":5
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":93.2740740741,
+    "AvgCost":2238.8888888889,
+    "TripCount":27
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":107.3068965517,
+    "AvgCost":2105.1724137931,
+    "TripCount":29
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":110.405,
+    "AvgCost":1582.5,
+    "TripCount":20
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Toronto",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":481.6335092381,
+    "AvgCost":2178.0722891566,
+    "TripCount":415
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Toronto",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":482.1372314063,
+    "AvgCost":2085.7142857143,
+    "TripCount":63
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Toronto",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":280.9199582391,
+    "AvgCost":2115.5629139073,
+    "TripCount":1359
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Toronto",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":323.0359505362,
+    "AvgCost":2200.0,
+    "TripCount":69
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Toronto",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":281.5258549821,
+    "AvgCost":2091.0447761194,
+    "TripCount":67
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Toronto",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":167.9496533984,
+    "AvgCost":2105.0387596899,
+    "TripCount":387
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Toronto",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":378.9124886838,
+    "AvgCost":2176.6759776536,
+    "TripCount":358
+  },
+  {
+    "DepartureLocationCity":"New York",
+    "ArrivalLocationCity":"Toronto",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":379.5310618619,
+    "AvgCost":2125.6227758007,
+    "TripCount":281
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Auckland",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":40.8,
+    "AvgCost":2191.8367346939,
+    "TripCount":49
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Auckland",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":33.28,
+    "AvgCost":1800.0,
+    "TripCount":5
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Auckland",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":1003.621651124,
+    "AvgCost":2266.5,
+    "TripCount":100
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Auckland",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":681.3685871953,
+    "AvgCost":2173.6220472441,
+    "TripCount":381
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Auckland",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":66.5444444444,
+    "AvgCost":2683.3333333333,
+    "TripCount":9
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Auckland",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":994.81165112,
+    "AvgCost":2340.0,
+    "TripCount":5
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Auckland",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":34.2451612903,
+    "AvgCost":2274.1935483871,
+    "TripCount":31
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Auckland",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":50.5966666667,
+    "AvgCost":2685.0,
+    "TripCount":30
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Beijing",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":6754.6140111313,
+    "AvgCost":2177.2727272727,
+    "TripCount":99
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Beijing",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":6753.0300664211,
+    "AvgCost":2234.2105263158,
+    "TripCount":19
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Beijing",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":7508.3171630847,
+    "AvgCost":2134.5762711864,
+    "TripCount":295
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Beijing",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":2679.6531803252,
+    "AvgCost":2092.6470588235,
+    "TripCount":612
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Beijing",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":4355.3383162222,
+    "AvgCost":2433.3333333333,
+    "TripCount":18
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Beijing",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":10309.98269,
+    "AvgCost":2587.5,
+    "TripCount":20
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Beijing",
+    "ShippingTypeDescription":"Train",
+    "AvgCO2e":1140.570495,
+    "AvgCost":2078.4,
+    "TripCount":125
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Beijing",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":5224.0671640606,
+    "AvgCost":2216.6666666667,
+    "TripCount":99
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Beijing",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":5207.9732246667,
+    "AvgCost":2375.8620689655,
+    "TripCount":87
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Brisbane",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":612.2376039056,
+    "AvgCost":2156.5573770492,
+    "TripCount":427
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Brisbane",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":604.0391923882,
+    "AvgCost":2122.0588235294,
+    "TripCount":68
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Brisbane",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":428.088993877,
+    "AvgCost":2299.1803278689,
+    "TripCount":61
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Brisbane",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":494.2662114724,
+    "AvgCost":2149.8648648649,
+    "TripCount":370
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Brisbane",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":496.1631246908,
+    "AvgCost":2052.9520295203,
+    "TripCount":271
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Frankfurt",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":13595.2529725764,
+    "AvgCost":2169.212962963,
+    "TripCount":1296
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Frankfurt",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":4718.9084291944,
+    "AvgCost":2127.3547094188,
+    "TripCount":3992
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Frankfurt",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":18736.659824359,
+    "AvgCost":2051.9230769231,
+    "TripCount":78
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Los Angeles",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":9961.1281698684,
+    "AvgCost":2138.6436597111,
+    "TripCount":1246
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Los Angeles",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":3467.8820367023,
+    "AvgCost":2169.9358059914,
+    "TripCount":4206
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Los Angeles",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":13720.8015634884,
+    "AvgCost":2199.4186046512,
+    "TripCount":86
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Melbourne",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":590.0357913885,
+    "AvgCost":2157.6059850374,
+    "TripCount":401
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Melbourne",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":593.8142088917,
+    "AvgCost":2267.5,
+    "TripCount":60
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Melbourne",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":414.7242320448,
+    "AvgCost":2244.8275862069,
+    "TripCount":58
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Melbourne",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":474.9711308261,
+    "AvgCost":2190.1960784314,
+    "TripCount":306
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Melbourne",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":480.688983933,
+    "AvgCost":2177.4418604651,
+    "TripCount":215
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Perth",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":2319.1015602118,
+    "AvgCost":2224.3735763098,
+    "TripCount":439
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Perth",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":2317.7144319315,
+    "AvgCost":2210.9589041096,
+    "TripCount":73
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Perth",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":1512.4400998649,
+    "AvgCost":2164.8648648649,
+    "TripCount":74
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Perth",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":1802.1710751818,
+    "AvgCost":2194.1761363636,
+    "TripCount":352
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Perth",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":1812.8099360123,
+    "AvgCost":2150.462962963,
+    "TripCount":324
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Singapore",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":5242.2614107338,
+    "AvgCost":2144.7841726619,
+    "TripCount":1112
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Singapore",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":1856.0975748913,
+    "AvgCost":2168.0593358737,
+    "TripCount":3674
+  },
+  {
+    "DepartureLocationCity":"Sydney",
+    "ArrivalLocationCity":"Singapore",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":7200.6984626316,
+    "AvgCost":2222.3684210526,
+    "TripCount":76
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Buenos Aires",
+    "ShippingTypeDescription":"BMW 3 diesel",
+    "AvgCO2e":1408.4542528322,
+    "AvgCost":2173.5197368421,
+    "TripCount":304
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Buenos Aires",
+    "ShippingTypeDescription":"BMW 3 plugin hybrid",
+    "AvgCO2e":1409.5269817115,
+    "AvgCost":1952.8846153846,
+    "TripCount":52
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Buenos Aires",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":897.4886917,
+    "AvgCost":2117.2566371681,
+    "TripCount":452
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Buenos Aires",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":646.9936807043,
+    "AvgCost":2136.7788461538,
+    "TripCount":1872
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Buenos Aires",
+    "ShippingTypeDescription":"Fiat 500 electric",
+    "AvgCO2e":963.6996641578,
+    "AvgCost":2296.6666666667,
+    "TripCount":45
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Buenos Aires",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":912.4243427429,
+    "AvgCost":2314.2857142857,
+    "TripCount":28
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Buenos Aires",
+    "ShippingTypeDescription":"Volkswagen Golf diesel",
+    "AvgCO2e":1112.3034359116,
+    "AvgCost":2104.8192771084,
+    "TripCount":249
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Buenos Aires",
+    "ShippingTypeDescription":"Volkswagen Golf petrol",
+    "AvgCO2e":1112.4177683489,
+    "AvgCost":2143.0493273543,
+    "TripCount":223
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Johannesburg",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":6247.6161273539,
+    "AvgCost":2185.5106888361,
+    "TripCount":842
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Johannesburg",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":2242.9769147127,
+    "AvgCost":2131.8838304553,
+    "TripCount":3185
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Johannesburg",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":8570.1029756923,
+    "AvgCost":1600.9615384615,
+    "TripCount":52
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Lisbon",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":6577.515747397,
+    "AvgCost":2164.824120603,
+    "TripCount":199
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Lisbon",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":2305.0209781989,
+    "AvgCost":2181.8370165746,
+    "TripCount":724
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Lisbon",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":9051.544598,
+    "AvgCost":1856.25,
+    "TripCount":16
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Miami",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":5451.7505990411,
+    "AvgCost":2118.4931506849,
+    "TripCount":1168
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Miami",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":1914.3549258045,
+    "AvgCost":2161.8297587131,
+    "TripCount":4476
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Miami",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":7505.4201802222,
+    "AvgCost":2397.9166666667,
+    "TripCount":72
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"Business Class Flight",
+    "AvgCO2e":15335.4224349296,
+    "AvgCost":2085.2112676056,
+    "TripCount":142
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"Economy Flight",
+    "AvgCO2e":5359.8069039677,
+    "AvgCost":2144.973070018,
+    "TripCount":557
+  },
+  {
+    "DepartureLocationCity":"S\u00c3\u00a3o Paulo",
+    "ArrivalLocationCity":"Tokyo",
+    "ShippingTypeDescription":"First Class Flight",
+    "AvgCO2e":21111.44216,
+    "AvgCost":2015.625,
+    "TripCount":16
+  }
+]
