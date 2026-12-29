@@ -14,7 +14,7 @@ CONTINENT_MAP = {
     'IT': 'Europe', 'NL': 'Europe', 'PT': 'Europe', 'RU': 'Europe', 'TR': 'Europe',
     'CN': 'Asia', 'JP': 'Asia', 'IN': 'Asia', 'SG': 'Asia',
     'AU': 'Oceania', 'NZ': 'Oceania',
-    'BR': 'South America', 'ZA': 'Africa'
+    'BR': 'South America', 'AR': 'South America', 'ZA': 'Africa'
 }
 
 # DEFRA Official Industry Emissions Multipliers (relative to Economy Flight)
@@ -229,8 +229,8 @@ def run_sustainability_analysis(base_dir):
     # ---------------------------------------------------------
     # 7. NET ZERO 2030 GLIDEPATH
     # ---------------------------------------------------------
-    # 2024 annual baseline
-    baseline_2024_co2 = 174.75e6 # kg CO2e
+    # 2024 annual baseline (derived directly from dataset total — no stale hardcoded constant)
+    baseline_2024_co2 = float(total_emissions_kg)
     annual_reduction_pct_required = 100.0 / 6.0 # 16.7% per year to reach 0 by 2030
     
     years = [2024, 2025, 2026, 2027, 2028, 2029, 2030]

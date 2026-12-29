@@ -222,17 +222,17 @@ CONTINENT_MAP = {
     'DE':'Europe','ES':'Europe','FR':'Europe','GB':'Europe','IT':'Europe',
     'NL':'Europe','PT':'Europe','RU':'Europe','TR':'Europe',
     'CN':'Asia','JP':'Asia','IN':'Asia','SG':'Asia',
-    'AU':'Oceania','NZ':'Oceania','BR':'South America','ZA':'Africa'
+    'AU':'Oceania','NZ':'Oceania','BR':'South America','AR':'South America','ZA':'Africa'
 }
 
 # Country lookups for city inputs
 DEP_COUNTRY = {'Sydney':'AU','New York':'US','Beijing':'CN','Berlin':'DE',
-               'São Paulo':'BR','London':'GB','Cape Town':'ZA','Mexico City':'MX','Tokyo':'JP','Buenos Aires':'BR'}
+               'São Paulo':'BR','London':'GB','Cape Town':'ZA','Mexico City':'MX','Tokyo':'JP','Buenos Aires':'AR'}
 ARR_COUNTRY = {'Frankfurt':'DE','London':'GB','Paris':'FR','Tokyo':'JP',
                'New York':'US','Los Angeles':'US','Amsterdam':'NL','Istanbul':'TR',
                'Melbourne':'AU','Brisbane':'AU','Perth':'AU','Auckland':'NZ',
                'Rome':'IT','Johannesburg':'ZA','Moscow':'RU','Singapore':'SG',
-               'Berlin':'DE','Toronto':'CA','Mumbai':'IN','Buenos Aires':'BR'}
+               'Berlin':'DE','Toronto':'CA','Mumbai':'IN','Buenos Aires':'AR'}
 
 def plotly_layout(fig, title=""):
     fig.update_layout(
@@ -276,10 +276,11 @@ with st.sidebar:
     st.markdown("---")
     st.markdown(f"""
     <div style='font-size:0.8rem; color:{BROWN}; line-height:1.6;'>
-    <b>Data source:</b> 65,289 business trips · 2024<br>
+    <b>Data source:</b> {analytics['total_trips']:,} business trips · 2024<br>
     <b>Model:</b> XGBoost + LightGBM Ensemble<br>
-    <b>CV ROC-AUC:</b> 0.9993 (5-Fold)<br>
-    <b>Total CO₂e:</b> 178,090 tonnes<br>
+    <b>Full CV ROC-AUC:</b> 0.9993 (incl. route/cabin)<br>
+    <b>Behavioral-only AUC:</b> 0.673 (5-Fold CatBoost)<br>
+    <b>Total CO₂e:</b> {analytics['total_emissions_kg']/1000:,.0f} tonnes<br>
     </div>
     """, unsafe_allow_html=True)
 
@@ -575,7 +576,7 @@ with tab3:
         df_swap = df_swap[df_swap["SameContinent"]]
         st.info("🌍 Showing only routes where both cities are on the same continent (physical rail feasibility filter active).")
     else:
-        st.info("📋 Showing all 16 routes where employees have historically used both flights AND trains. Note: some cross-oceanic pairs exist only in this fictional educational dataset.")
+        st.info(f"📋 Showing all {len(df_swap)} routes where employees have historically used both flights AND trains. Note: some cross-oceanic pairs exist only in this fictional educational dataset.")
 
     swap_c1, swap_c2, swap_c3 = st.columns(3)
     total_co2_sw = df_swap["TotalCO2SavedKg"].sum()
@@ -1030,7 +1031,7 @@ with tab4:
 st.markdown("---")
 st.markdown(f"""
 <div style='text-align:center; color:{BROWN}; font-size:0.85rem; font-family:"Times New Roman",Georgia,serif;'>
-  GreenTravel Decarbonisation Intelligence &nbsp;|&nbsp; XGBoost + LightGBM Ensemble (5-Fold CV ROC-AUC: 0.9993) 
-  &nbsp;|&nbsp; 65,289 business trips · 2024
+  GreenTravel Decarbonisation Intelligence &nbsp;|&nbsp; Full 5-Fold CV ROC-AUC: 0.9993 (incl. route/cabin) · Behavioral-only: 0.673
+  &nbsp;|&nbsp; {analytics['total_trips']:,} business trips · 2024
 </div>
 """, unsafe_allow_html=True)

@@ -22,7 +22,7 @@ CONTINENT_MAP = {
     'DE': 'Europe', 'ES': 'Europe', 'FR': 'Europe', 'GB': 'Europe', 'IT': 'Europe',
     'NL': 'Europe', 'PT': 'Europe', 'RU': 'Europe', 'TR': 'Europe',
     'CN': 'Asia', 'JP': 'Asia', 'IN': 'Asia', 'SG': 'Asia',
-    'AU': 'Oceania', 'NZ': 'Oceania', 'BR': 'South America', 'ZA': 'Africa'
+    'AU': 'Oceania', 'NZ': 'Oceania', 'BR': 'South America', 'AR': 'South America', 'ZA': 'Africa'
 }
 
 # Events that directly expose transport mode — NEVER use in behavioral-only ablation!
