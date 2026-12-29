@@ -1,0 +1,319 @@
+{
+  "model_version": "v3_excess_flight_emissions",
+  "target_definition": "Flight TransportCO2e > 1.5x route Economy Flight median (train-fold only)",
+  "scope": {
+    "n_flight_trips": 36551,
+    "n_economy_referenced_routes": 14,
+    "excluded_ground_and_non_econ_routes": 28738,
+    "positive_rate_oof": 0.2372
+  },
+  "proxy_audit_oop_pct_by_mode": {
+    "Business Class Flight": 47.6,
+    "First Class Flight": 46.4,
+    "BMW 3 plugin hybrid": 19.7,
+    "Volkswagen Golf diesel": 19.0,
+    "Train": 18.9,
+    "Volkswagen Golf petrol": 18.8,
+    "BMW 3 diesel": 18.4,
+    "Fiat 500 electric": 18.3,
+    "Economy Flight": 1.0
+  },
+  "feature_sets": {
+    "SetA_StrictContext": [
+      "Route",
+      "DepContinent",
+      "IsIntercontinental",
+      "HotelNights",
+      "Purpose",
+      "BusinessUnit",
+      "DaysPreapproved",
+      "SubmitMonth",
+      "SubmitDayOfWeek",
+      "SubmitHour",
+      "IsWeekendSubmit"
+    ],
+    "SetB_WithPolicy": [
+      "Route",
+      "DepContinent",
+      "IsIntercontinental",
+      "HotelNights",
+      "Purpose",
+      "BusinessUnit",
+      "DaysPreapproved",
+      "SubmitMonth",
+      "SubmitDayOfWeek",
+      "SubmitHour",
+      "IsWeekendSubmit",
+      "BookingToSubmitHours",
+      "OutOfPolicyFlag"
+    ],
+    "SetC_WithProcess": [
+      "Route",
+      "DepContinent",
+      "IsIntercontinental",
+      "HotelNights",
+      "Purpose",
+      "BusinessUnit",
+      "DaysPreapproved",
+      "SubmitMonth",
+      "SubmitDayOfWeek",
+      "SubmitHour",
+      "IsWeekendSubmit",
+      "BookingToSubmitHours",
+      "OutOfPolicyFlag",
+      "SubmitToApprovalHours",
+      "NonModeStepCount",
+      "OutOfOrderFlag",
+      "NumReworkOrEdits",
+      "HasReworkOrEdit",
+      "ExpenseDeniedFlag",
+      "ExpenseDenialReason",
+      "ExpenseReimbReason",
+      "ProcessCode",
+      "IsStandardVariant",
+      "ExtensionLength",
+      "HasTripExtension"
+    ]
+  },
+  "results": {
+    "SetA_StrictContext__Dummy": {
+      "roc_auc": 0.49821559438620633,
+      "pr_auc": 0.23631532102242647,
+      "brier_score": 0.18092403724198391,
+      "f1_at_0.5": 0.0,
+      "precision_at_0.5": 0.0,
+      "recall_at_0.5": 0.0,
+      "precision_top_10pct": 0.2344733242134063,
+      "excess_co2_captured_top_10pct": 9.8,
+      "brier_isotonic_inner": 0.18092403724198391,
+      "positive_rate": 0.23717545347596508,
+      "n_features": 11,
+      "train_time_s": 0.34
+    },
+    "SetA_StrictContext__LogReg": {
+      "roc_auc": 0.6542288766852916,
+      "pr_auc": 0.34460524945566373,
+      "brier_score": 0.17064418176773063,
+      "f1_at_0.5": 0.002761477390403866,
+      "precision_at_0.5": 0.5454545454545454,
+      "recall_at_0.5": 0.0013842427038874149,
+      "precision_top_10pct": 0.39644322845417235,
+      "excess_co2_captured_top_10pct": 11.47,
+      "brier_isotonic_inner": 0.17146364834953184,
+      "positive_rate": 0.23717545347596508,
+      "n_features": 11,
+      "train_time_s": 4.24
+    },
+    "SetA_StrictContext__LightGBM": {
+      "roc_auc": 0.660842170424577,
+      "pr_auc": 0.35451374615058984,
+      "brier_score": 0.17016321997434458,
+      "f1_at_0.5": 0.06158167675021608,
+      "precision_at_0.5": 0.4855195911413969,
+      "recall_at_0.5": 0.0328757642173261,
+      "precision_top_10pct": 0.4051983584131327,
+      "excess_co2_captured_top_10pct": 14.29,
+      "brier_isotonic_inner": 0.170187359229983,
+      "positive_rate": 0.23717545347596508,
+      "n_features": 11,
+      "train_time_s": 10.7
+    },
+    "SetB_WithPolicy__LogReg": {
+      "roc_auc": 0.7848612690385811,
+      "pr_auc": 0.6775248602960198,
+      "brier_score": 0.11196665369936148,
+      "f1_at_0.5": 0.626346568174823,
+      "precision_at_0.5": 0.9406055003466605,
+      "recall_at_0.5": 0.46948898373514825,
+      "precision_top_10pct": 0.9403556771545828,
+      "excess_co2_captured_top_10pct": 40.15,
+      "brier_isotonic_inner": 0.11241611772962694,
+      "positive_rate": 0.23717545347596508,
+      "n_features": 13,
+      "train_time_s": 4.85
+    },
+    "SetB_WithPolicy__LightGBM": {
+      "roc_auc": 0.7785848803399003,
+      "pr_auc": 0.6739901165488642,
+      "brier_score": 0.11273940468586179,
+      "f1_at_0.5": 0.626346568174823,
+      "precision_at_0.5": 0.9406055003466605,
+      "recall_at_0.5": 0.46948898373514825,
+      "precision_top_10pct": 0.9455540355677154,
+      "excess_co2_captured_top_10pct": 38.97,
+      "brier_isotonic_inner": 0.11254657989794889,
+      "positive_rate": 0.23717545347596508,
+      "n_features": 13,
+      "train_time_s": 7.83
+    },
+    "SetB_WithPolicy__CatBoost": {
+      "roc_auc": 0.7802641347433492,
+      "pr_auc": 0.6748372217262731,
+      "brier_score": 0.11239402267005481,
+      "f1_at_0.5": 0.626346568174823,
+      "precision_at_0.5": 0.9406055003466605,
+      "recall_at_0.5": 0.46948898373514825,
+      "precision_top_10pct": 0.946922024623803,
+      "excess_co2_captured_top_10pct": 38.73,
+      "brier_isotonic_inner": 0.11239402267005481,
+      "positive_rate": 0.23717545347596508,
+      "n_features": 13,
+      "train_time_s": 13.9
+    },
+    "SetC_WithProcess__LightGBM": {
+      "roc_auc": 0.7759790491591755,
+      "pr_auc": 0.66956796451615,
+      "brier_score": 0.11315363369390313,
+      "f1_at_0.5": 0.626346568174823,
+      "precision_at_0.5": 0.9406055003466605,
+      "recall_at_0.5": 0.46948898373514825,
+      "precision_top_10pct": 0.9430916552667579,
+      "excess_co2_captured_top_10pct": 39.19,
+      "brier_isotonic_inner": 0.1127824072924979,
+      "positive_rate": 0.23717545347596508,
+      "n_features": 25,
+      "train_time_s": 10.94
+    }
+  },
+  "slices": {
+    "SetA_by_Route_top6": [
+      {
+        "slice": "S\u00c3\u00a3o Paulo -> Miami",
+        "n": 5716,
+        "pos_rate": 0.217,
+        "roc_auc": 0.611,
+        "brier": 0.1656
+      },
+      {
+        "slice": "Sydney -> Los Angeles",
+        "n": 5538,
+        "pos_rate": 0.241,
+        "roc_auc": 0.6088,
+        "brier": 0.1778
+      },
+      {
+        "slice": "Sydney -> Frankfurt",
+        "n": 5366,
+        "pos_rate": 0.256,
+        "roc_auc": 0.5945,
+        "brier": 0.187
+      },
+      {
+        "slice": "Sydney -> Singapore",
+        "n": 4862,
+        "pos_rate": 0.244,
+        "roc_auc": 0.6034,
+        "brier": 0.1806
+      },
+      {
+        "slice": "S\u00c3\u00a3o Paulo -> Johannesburg",
+        "n": 4079,
+        "pos_rate": 0.219,
+        "roc_auc": 0.6278,
+        "brier": 0.1648
+      },
+      {
+        "slice": "Beijing -> New Delhi",
+        "n": 2345,
+        "pos_rate": 0.36,
+        "roc_auc": 0.5998,
+        "brier": 0.2242
+      }
+    ],
+    "SetB_by_Route_top6": [
+      {
+        "slice": "S\u00c3\u00a3o Paulo -> Miami",
+        "n": 5716,
+        "pos_rate": 0.217,
+        "roc_auc": 0.7176,
+        "brier": 0.1081
+      },
+      {
+        "slice": "Sydney -> Los Angeles",
+        "n": 5538,
+        "pos_rate": 0.241,
+        "roc_auc": 0.7146,
+        "brier": 0.1209
+      },
+      {
+        "slice": "Sydney -> Frankfurt",
+        "n": 5366,
+        "pos_rate": 0.256,
+        "roc_auc": 0.7272,
+        "brier": 0.1231
+      },
+      {
+        "slice": "Sydney -> Singapore",
+        "n": 4862,
+        "pos_rate": 0.244,
+        "roc_auc": 0.7325,
+        "brier": 0.12
+      },
+      {
+        "slice": "S\u00c3\u00a3o Paulo -> Johannesburg",
+        "n": 4079,
+        "pos_rate": 0.219,
+        "roc_auc": 0.7476,
+        "brier": 0.1018
+      },
+      {
+        "slice": "Beijing -> New Delhi",
+        "n": 2345,
+        "pos_rate": 0.36,
+        "roc_auc": 0.7337,
+        "brier": 0.1567
+      }
+    ],
+    "SetB_by_BusinessUnit_top6": [
+      {
+        "slice": "Sales",
+        "n": 12354,
+        "pos_rate": 0.238,
+        "roc_auc": 0.7777,
+        "brier": 0.1114
+      },
+      {
+        "slice": "Marketing",
+        "n": 6847,
+        "pos_rate": 0.235,
+        "roc_auc": 0.7831,
+        "brier": 0.1116
+      },
+      {
+        "slice": "Value Engineering",
+        "n": 3571,
+        "pos_rate": 0.237,
+        "roc_auc": 0.778,
+        "brier": 0.1156
+      },
+      {
+        "slice": "Customer Support",
+        "n": 2994,
+        "pos_rate": 0.244,
+        "roc_auc": 0.7736,
+        "brier": 0.1175
+      },
+      {
+        "slice": "Executive Management",
+        "n": 2625,
+        "pos_rate": 0.224,
+        "roc_auc": 0.785,
+        "brier": 0.1085
+      },
+      {
+        "slice": "Ecosystem",
+        "n": 2035,
+        "pos_rate": 0.253,
+        "roc_auc": 0.7694,
+        "brier": 0.1156
+      }
+    ]
+  },
+  "known_limitations": [
+    "OutOfPolicy is triggered heavily by Business/First Class (~47% vs 1.0% Economy) \u2014 Set B/C reflect reverse-causality/proxy lift, not pure pre-booking intent.",
+    "Dataset has no employee history in the private test set and no calendar year across cohorts, so temporal validation is not meaningful here.",
+    "Because Economy Flight baseline exists on only 14 routes, ground/car-only routes (10 routes) are excluded to avoid mixing car emissions against Train medians.",
+    "Even inside Business Class, only ~54% exceed 1.5x route Economy median \u2014 threshold sensitivity (1.25x vs 1.5x vs 2.0x) should be reviewed before production alerting.",
+    "Process-mining features in Set C occur post-submission/post-trip and cannot be used for live pre-booking blocking."
+  ]
+}
