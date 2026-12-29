@@ -200,7 +200,8 @@ st.markdown(f"""
 @st.cache_data(show_spinner="Loading travel analytics — just a moment...")
 def load_analytics():
     from src.sustainability_analytics import run_sustainability_analysis
-    return run_sustainability_analysis(BASE_DIR)
+    data_root = BASE_DIR if os.path.isdir(os.path.join(BASE_DIR, "ps")) else os.path.dirname(BASE_DIR)
+    return run_sustainability_analysis(data_root)
 
 @st.cache_data(show_spinner=False)
 def load_benchmarks():
